@@ -4,7 +4,7 @@ Duo helps you attach 2-factor authentication to your existing authentication sys
 
 # Duo Web
 
-Duo Web is the lowest friction way to setup 2-factor auth on your app with Duo. Check out the [Duo Documentation](https://www.duosecurity.com/docs/duoweb) for more details. Check out our example [over here]()
+Duo Web is the lowest friction way to setup 2-factor auth on your app with Duo. Check out the [Duo Documentation](https://www.duosecurity.com/docs/duoweb) for more details. Check out our example [over here](Duo Web Example)
 
 # API Access
 
