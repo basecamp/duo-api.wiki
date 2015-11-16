@@ -46,7 +46,7 @@ class DuoController < ApplicationController
 end
 ```
 ```erb
-# duo.html.erb
+<%# duo.html.erb %>
 <html>
   <head>
     <script src="/javascripts/Duo-Web-v1.bundled.min.js"></script>
