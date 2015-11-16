@@ -44,7 +44,8 @@ class DuoController < ApplicationController
     end
   end
 end
-
+```
+```erb
 # duo.html.erb
 <html>
   <head>
